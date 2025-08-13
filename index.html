@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Waiver</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 30px;
+        line-height: 1.6;
+        max-width: 800px;
+        text-align: left;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    h1 {
+        text-align: center;
+    }
+    #accept-btn {
+        display: block;
+        margin: 40px auto;
+        padding: 15px 30px;
+        font-size: 18px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+    #accept-btn:hover {
+        background-color: #45a049;
+    }
+    #popup {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: white;
+        padding: 20px 40px;
+        border: 2px solid #4CAF50;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        font-size: 20px;
+        z-index: 1000;
+    }
+    #popup-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.3);
+        z-index: 999;
+    }
+    h2 {
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Waiver Agreement</h1>
+
+<h2>1. ACKNOWLEDGEMENT OF INHERENT RISK</h2>
+<p>I understand and accept that my participation in biking, e-biking, e-scootering, and any other
+activities associated with equipment rented from Spokes Bicycle Rentals & Espresso Bar Inc.,
+(“Spokes”), is voluntary and involves inherent risks, including risks of bodily injury, death, and
+property damage. I freely accept and assume all such risks and I understand and agree that I will
+be primarily responsible for my own safety while using equipment rented from Spokes (“Spokes
+Equipment”).</p>
+
+<h2>2. WAIVER AND RELEASE</h2>
+<p>I, on my own behalf and on behalf of my estate, heirs, agents, administrators, and assigns, hereby
+waive, release, and forever discharge Spokes and all of its agents, employees, and affiliated
+companies, (collectively, the “Releasees”), from any and all actions, claims, causes of action, and
+liabilities arising from or in any way related directly or indirectly to my use or operation of
+Spokes Equipment, including but not limited to any negligence, breach of contract, breach of duty
+of care, or breach of any statutory or other duty by any Releasee.</p>
+
+<h2>3. INDEMNIFICATION</h2>
+<p>I hereby to agree to indemnify, defend, and hold the Releasees harmless from any and all actions,
+claims, causes of action, liabilities, expenses, and costs, including reasonable legal costs, arising
+from or in any way related, directly or indirectly, to my use or operation of Spokes Equipment
+and/or the use or operation of Spokes Equipment by a minor in my care.</p>
+
+<p>I also agree to fully indemnify Spokes for the fair market value of all Spokes Equipment that is
+lost or destroyed while rented by me or while otherwise in my care or control and I further agree
+to fully indemnify Spokes for the costs of repairing any damage to Spokes Equipment that
+occurred while that Spokes Equipment was rented by me or while it was otherwise in my care or
+control. Where due and owing, I consent to Spokes charging the full amount of this indemnity to
+my credit card on file with Spokes.</p>
+
+<h2>4. REPRESENTATIONS</h2>
+<p>(a) Neither I nor any minor in my care will do anything while using Spokes Equipment that
+could reasonably pose a hazard to others;<br>
+(b) I and any minor in my care will strictly adhere to all applicable laws and regulations,
+including bylaws and statutory enactments, while using or operating Spokes Equipment;
+and<br>
+(c) I, and any minor in my care, possess the ability, fitness, and skill reasonably required to
+use and operate the Spokes Equipment that I have rented or obtained, directly or
+indirectly, from Spokes.</p>
+
+<p><strong>BY CLICKING “SUBMIT”, I CONFIRM THAT I HAVE READ AND FULLY
+UNDERSTOOD ALL OF THE ABOVE TERMS</strong></p>
+
+<button id="accept-btn">SUBMIT</button>
+
+<div id="popup-overlay"></div>
+<div id="popup">Thank you</div>
+
+<script>
+    const btn = document.getElementById('accept-btn');
+    const popup = document.getElementById('popup');
+    const overlay = document.getElementById('popup-overlay');
+
+    btn.addEventListener('click', () => {
+        overlay.style.display = 'block';
+        popup.style.display = 'block';
+        setTimeout(() => {
+            popup.style.display = 'none';
+            overlay.style.display = 'none';
+        }, 2000);
+    });
+</script>
+
+</body>
+</html>
